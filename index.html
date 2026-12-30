@@ -1,0 +1,1047 @@
+<html>
+  <head>
+    <title>Shop CR7</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <!-- header -->
+    <header
+      class="py-3"
+      style="background: linear-gradient(135deg, #0099ff, #ff2600)"
+    >
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center">
+          <img
+            src="./image/CR7.png"
+            alt="Logo"
+            width="60"
+            height="60"
+            class="me-2 rounded-circle"
+          />
+          <h1 class="h4 text-light mb-0">Shop CR7</h1>
+        </div>
+        <div class="text-white">
+          <a
+            href="#"
+            class="text-white text-decoration-none me-2"
+            data-bs-toggle="modal"
+            data-bs-target="#loginModal"
+            >Đăng nhập</a
+          >
+          |
+          <a
+            href="#"
+            class="text-white text-decoration-none ms-2"
+            data-bs-toggle="modal"
+            data-bs-target="#registerModal"
+            >Đăng ký</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Modal Đăng nhập -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
+          <div
+            class="modal-header text-white"
+            style="background: linear-gradient(135deg, #0099ff, #ff2600)"
+          >
+            <h5 class="modal-title fw-bold">ĐĂNG NHẬP SHOP CR7</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body p-4">
+            <form>
+              <div class="mb-3">
+                <label class="form-label fw-semibold"
+                  >Email hoặc Tên đăng nhập</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Nhập email..."
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Mật khẩu</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  placeholder="Nhập mật khẩu..."
+                  required
+                />
+              </div>
+              <div
+                class="d-flex justify-content-between align-items-center mb-3"
+              >
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="rememberMe"
+                  />
+                  <label class="form-check-label" for="rememberMe"
+                    >Ghi nhớ đăng nhập</label
+                  >
+                </div>
+                <a href="#" class="text-decoration-none small text-danger"
+                  >Quên mật khẩu?</a
+                >
+              </div>
+              <button
+                type="submit"
+                class="btn w-100 text-white fw-bold py-2"
+                style="background: linear-gradient(135deg, #0099ff, #ff2600)"
+              >
+                ĐĂNG NHẬP
+              </button>
+            </form>
+          </div>
+          <div class="modal-footer justify-content-center bg-light">
+            <span class="small">Chưa có tài khoản?</span>
+            <a
+              href="#"
+              class="small fw-bold text-primary text-decoration-none"
+              data-bs-toggle="modal"
+              data-bs-target="#registerModal"
+              >Đăng ký ngay</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Đăng ký -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
+          <div
+            class="modal-header text-white"
+            style="background: linear-gradient(135deg, #0099ff, #ff2600)"
+          >
+            <h5 class="modal-title fw-bold">ĐĂNG KÝ TÀI KHOẢN</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body p-4">
+            <form>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Họ và tên</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Nhập họ và tên..."
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="name@example.com"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Mật khẩu</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  placeholder="Tạo mật khẩu..."
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Nhập lại mật khẩu</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  placeholder="Xác nhận mật khẩu..."
+                  required
+                />
+              </div>
+              <button
+                type="submit"
+                class="btn w-100 text-white fw-bold py-2"
+                style="background: linear-gradient(135deg, #0099ff, #ff2600)"
+              >
+                ĐĂNG KÝ
+              </button>
+            </form>
+          </div>
+          <div class="modal-footer justify-content-center bg-light">
+            <span class="small">Đã có tài khoản?</span>
+            <a
+              href="#"
+              class="small fw-bold text-primary text-decoration-none"
+              data-bs-toggle="modal"
+              data-bs-target="#loginModal"
+              >Đăng nhập</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-warning">
+      <div class="container">
+        <ul
+          class="navbar-nav fw-bold collapse navbar-collapse justify-content-center"
+        >
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Trang chủ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="GioiThieu.html">Giới thiệu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ThuongHieu.html">Thương hiệu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="PhuKien.html">Phụ kiện</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="LienHe.html">Liên hệ</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- carousel -->
+    <div>
+      <div
+        id="carouselExampleInterval"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="10000">
+            <img src="image/banner.png" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+            <img src="image/euro.png" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="image/gold.png" class="d-block w-100" alt="..." />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Conten -->
+    <main class="bg-light py-5">
+      <div class="container">
+        <!-- Sản Phẩm Khuyến Mãi -->
+        <h2 class="text-center fw-bold mb-4">
+          <i class="bi bi-fire text-danger me-2"></i>Sản phẩm khuyến mãi
+        </h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4 mb-5">
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-3">
+              <img
+                src="./image/Juventus.png"
+                class="card-img-top"
+                alt="Áo Juv"
+                style="height: 180px; object-fit: contain"
+              />
+              <div class="card-body d-flex flex-column px-0 pb-0">
+                <h6 class="card-title mb-1">Áo Juventus</h6>
+                <p class="text-danger fw-bold mb-3">250.000 đ</p>
+                <button
+                  type="button"
+                  class="btn btn-dark btn-sm mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#juventusModal"
+                >
+                  <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-3">
+              <img
+                src="./image/Sporting.png"
+                class="card-img-top"
+                alt="Áo Sporting"
+                style="height: 180px; object-fit: contain"
+              />
+              <div class="card-body d-flex flex-column px-0 pb-0">
+                <h6 class="card-title mb-1">Áo Sporting lisbon</h6>
+                <p class="text-danger fw-bold mb-3">200.000 đ</p>
+                <button
+                  type="button"
+                  class="btn btn-dark btn-sm mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#sportingModal"
+                >
+                  <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-3">
+              <img
+                src="./image/17.png"
+                class="card-img-top"
+                alt="Áo Bồ Đào Nha"
+                style="height: 180px; object-fit: contain"
+              />
+              <div class="card-body d-flex flex-column px-0 pb-0">
+                <h6 class="card-title mb-1">Áo ĐT Bồ Đào Nha Thời Trẻ</h6>
+                <p class="text-danger fw-bold mb-3">170.000 đ</p>
+                <button
+                  type="button"
+                  class="btn btn-dark btn-sm mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#portugalYouthModal"
+                >
+                  <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-3">
+              <img
+                src="./image/MU2021.png"
+                class="card-img-top"
+                alt="Áo MU"
+                style="height: 180px; object-fit: contain"
+              />
+              <div class="card-body d-flex flex-column px-0 pb-0">
+                <h6 class="card-title mb-1">Áo Manchester United 2021</h6>
+                <p class="text-danger fw-bold mb-3">210.000 đ</p>
+                <button
+                  type="button"
+                  class="btn btn-dark btn-sm mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#mu2021Modal"
+                >
+                  <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal xác nhận thêm Áo Juventus -->
+        <div
+          class="modal fade"
+          id="juventusModal"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-start">
+              <div class="modal-header bg-dark">
+                <h5 class="modal-title fw-bold text-light">
+                  Đã thêm vào giỏ hàng
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="modal"
+                  aria-label="Đóng"
+                ></button>
+              </div>
+              <div class="modal-body d-flex align-items-center gap-3">
+                <img
+                  src="./image/Juventus.png"
+                  alt="Áo Juventus"
+                  style="width: 72px; height: 72px; object-fit: contain"
+                />
+                <div>
+                  <div class="fw-semibold">Áo Juventus</div>
+                  <div class="text-danger fw-bold">250.000 đ</div>
+                  <small class="text-muted">Số lượng: 1</small>
+                </div>
+              </div>
+              <div class="modal-footer bg-dark">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-bs-dismiss="modal"
+                >
+                  Tiếp tục mua
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-warning btn-sm"
+                  data-bs-dismiss="modal"
+                  data-bs-toggle="modal"
+                  data-bs-target="#cartModal"
+                >
+                  Xem giỏ hàng
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal xác nhận thêm Áo Sporting lisbon -->
+        <div
+          class="modal fade"
+          id="sportingModal"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-start">
+              <div class="modal-header bg-dark">
+                <h5 class="modal-title fw-bold text-light">
+                  Đã thêm vào giỏ hàng
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="modal"
+                  aria-label="Đóng"
+                ></button>
+              </div>
+              <div class="modal-body d-flex align-items-center gap-3">
+                <img
+                  src="./image/Sporting.png"
+                  alt="Áo Sporting lisbon"
+                  style="width: 72px; height: 72px; object-fit: contain"
+                />
+                <div>
+                  <div class="fw-semibold">Áo Sporting lisbon</div>
+                  <div class="text-danger fw-bold">200.000 đ</div>
+                  <small class="text-muted">Số lượng: 1</small>
+                </div>
+              </div>
+              <div class="modal-footer bg-dark">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-bs-dismiss="modal"
+                >
+                  Tiếp tục mua
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-warning btn-sm"
+                  data-bs-dismiss="modal"
+                  data-bs-toggle="modal"
+                  data-bs-target="#cartModal"
+                >
+                  Xem giỏ hàng
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal xác nhận thêm Áo ĐT Bồ Đào Nha Thời Trẻ -->
+        <div
+          class="modal fade"
+          id="portugalYouthModal"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-start">
+              <div class="modal-header bg-dark">
+                <h5 class="modal-title fw-bold text-light">
+                  Đã thêm vào giỏ hàng
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="modal"
+                  aria-label="Đóng"
+                ></button>
+              </div>
+              <div class="modal-body d-flex align-items-center gap-3">
+                <img
+                  src="./image/17.png"
+                  alt="Áo ĐT Bồ Đào Nha Thời Trẻ"
+                  style="width: 72px; height: 72px; object-fit: contain"
+                />
+                <div>
+                  <div class="fw-semibold">Áo ĐT Bồ Đào Nha Thời Trẻ</div>
+                  <div class="text-danger fw-bold">170.000 đ</div>
+                  <small class="text-muted">Số lượng: 1</small>
+                </div>
+              </div>
+              <div class="modal-footer bg-dark">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-bs-dismiss="modal"
+                >
+                  Tiếp tục mua
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-warning btn-sm"
+                  data-bs-dismiss="modal"
+                  data-bs-toggle="modal"
+                  data-bs-target="#cartModal"
+                >
+                  Xem giỏ hàng
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal xác nhận thêm Áo Manchester United 2021 -->
+        <div
+          class="modal fade"
+          id="mu2021Modal"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-start">
+              <div class="modal-header bg-dark">
+                <h5 class="modal-title fw-bold text-light">
+                  Đã thêm vào giỏ hàng
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="modal"
+                  aria-label="Đóng"
+                ></button>
+              </div>
+              <div class="modal-body d-flex align-items-center gap-3">
+                <img
+                  src="./image/MU2021.png"
+                  alt="Áo Manchester United 2021"
+                  style="width: 72px; height: 72px; object-fit: contain"
+                />
+                <div>
+                  <div class="fw-semibold">Áo Manchester United 2021</div>
+                  <div class="text-danger fw-bold">210.000 đ</div>
+                  <small class="text-muted">Số lượng: 1</small>
+                </div>
+              </div>
+              <div class="modal-footer bg-dark">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-bs-dismiss="modal"
+                >
+                  Tiếp tục mua
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-warning btn-sm"
+                  data-bs-dismiss="modal"
+                  data-bs-toggle="modal"
+                  data-bs-target="#cartModal"
+                >
+                  Xem giỏ hàng
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- modal -->
+        <div class="text-center my-3">
+          <button
+            class="btn btn-warning fw-bold"
+            data-bs-toggle="modal"
+            data-bs-target="#saleModal"
+          >
+            Nhận mã giảm giá
+          </button>
+        </div>
+
+        <div class="modal fade" id="saleModal" tabindex="-1" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center">
+              <div
+                class="modal-header bg-dark text-warning justify-content-center position-relative"
+              >
+                <h5 class="modal-title fw-bold">🔥 SIÊU SALE CR7 SHOP 🔥</h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white position-absolute end-0 me-3"
+                  data-bs-dismiss="modal"
+                ></button>
+              </div>
+              <div class="modal-body">
+                <p class="mb-1">
+                  Giảm ngay <strong>30%</strong> cho áo đấu phiên bản giới hạn!
+                </p>
+                <p class="mb-0">
+                  Nhập mã: <strong class="text-danger">CR7VIP</strong> khi thanh
+                  toán.
+                </p>
+              </div>
+              <div
+                class="modal-footer bg-dark text-white py-2 justify-content-center"
+              >
+                <small>Áp dụng đến hết hôm nay!</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sản Phẩm Nổi Bật -->
+        <h2 class="text-center fw-bold mb-4 pt-2">
+          <i class="bi bi-star-fill text-warning me-2"></i>Sản phẩm nổi bật
+        </h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-3">
+              <img
+                src="./image/MU2008.png"
+                class="card-img-top"
+                alt="Áo MU"
+                style="height: 180px; object-fit: contain"
+              />
+              <div class="card-body d-flex flex-column px-0 pb-0">
+                <h6 class="card-title mb-1">Áo Manchester United 2008</h6>
+                <p class="text-danger fw-bold mb-3">350.000 đ</p>
+                <button
+                  type="button"
+                  class="btn btn-dark btn-sm mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#mu2008Modal"
+                >
+                  <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-3">
+              <img
+                src="./image/bo dao nha.jfif"
+                class="card-img-top"
+                alt="Áo Bồ Đào Nha"
+                style="height: 180px; object-fit: contain"
+              />
+              <div class="card-body d-flex flex-column px-0 pb-0">
+                <h6 class="card-title mb-1">Áo ĐT Bồ Đào Nha</h6>
+                <p class="text-danger fw-bold mb-3">350.000 đ</p>
+                <button
+                  type="button"
+                  class="btn btn-dark btn-sm mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#portugalModal"
+                >
+                  <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-3">
+              <img
+                src="./image/Real Madrid 2017.png"
+                class="card-img-top"
+                alt="Áo Real"
+                style="height: 180px; object-fit: contain"
+              />
+              <div class="card-body d-flex flex-column px-0 pb-0">
+                <h6 class="card-title mb-1">Áo Real Madrid</h6>
+                <p class="text-danger fw-bold mb-3">380.000 đ</p>
+                <button
+                  type="button"
+                  class="btn btn-dark btn-sm mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#realModal"
+                >
+                  <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-3">
+              <img
+                src="./image/AL NASSR.png"
+                class="card-img-top"
+                alt="Áo Al Nassr"
+                style="height: 180px; object-fit: contain"
+              />
+              <div class="card-body d-flex flex-column px-0 pb-0">
+                <h6 class="card-title mb-1">Áo Al Nassr</h6>
+                <p class="text-danger fw-bold mb-3">320.000 đ</p>
+                <button
+                  type="button"
+                  class="btn btn-dark btn-sm mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#alNassrModal"
+                >
+                  <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal xác nhận thêm Áo Manchester United 2008 -->
+        <div
+          class="modal fade"
+          id="mu2008Modal"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-start">
+              <div class="modal-header bg-dark">
+                <h5 class="modal-title fw-bold text-light">
+                  Đã thêm vào giỏ hàng
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="modal"
+                  aria-label="Đóng"
+                ></button>
+              </div>
+              <div class="modal-body d-flex align-items-center gap-3">
+                <img
+                  src="./image/MU2008.png"
+                  alt="Áo Manchester United 2008"
+                  style="width: 72px; height: 72px; object-fit: contain"
+                />
+                <div>
+                  <div class="fw-semibold">Áo Manchester United 2008</div>
+                  <div class="text-danger fw-bold">350.000 đ</div>
+                  <small class="text-muted">Số lượng: 1</small>
+                </div>
+              </div>
+              <div class="modal-footer bg-dark">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-bs-dismiss="modal"
+                >
+                  Tiếp tục mua
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-warning btn-sm"
+                  data-bs-dismiss="modal"
+                  data-bs-toggle="modal"
+                  data-bs-target="#cartModal"
+                >
+                  Xem giỏ hàng
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal xác nhận thêm Áo ĐT Bồ Đào Nha -->
+        <div
+          class="modal fade"
+          id="portugalModal"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-start">
+              <div class="modal-header bg-dark">
+                <h5 class="modal-title fw-bold text-light">
+                  Đã thêm vào giỏ hàng
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="modal"
+                  aria-label="Đóng"
+                ></button>
+              </div>
+              <div class="modal-body d-flex align-items-center gap-3">
+                <img
+                  src="./image/bo dao nha.jfif"
+                  alt="Áo ĐT Bồ Đào Nha"
+                  style="width: 72px; height: 72px; object-fit: contain"
+                />
+                <div>
+                  <div class="fw-semibold">Áo ĐT Bồ Đào Nha</div>
+                  <div class="text-danger fw-bold">350.000 đ</div>
+                  <small class="text-muted">Số lượng: 1</small>
+                </div>
+              </div>
+              <div class="modal-footer bg-dark">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-bs-dismiss="modal"
+                >
+                  Tiếp tục mua
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-warning btn-sm"
+                  data-bs-dismiss="modal"
+                  data-bs-toggle="modal"
+                  data-bs-target="#cartModal"
+                >
+                  Xem giỏ hàng
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal xác nhận thêm Áo Real Madrid -->
+        <div class="modal fade" id="realModal" tabindex="-1" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-start">
+              <div class="modal-header bg-dark">
+                <h5 class="modal-title fw-bold text-light">
+                  Đã thêm vào giỏ hàng
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="modal"
+                  aria-label="Đóng"
+                ></button>
+              </div>
+              <div class="modal-body d-flex align-items-center gap-3">
+                <img
+                  src="./image/Real Madrid 2017.png"
+                  alt="Áo Real Madrid"
+                  style="width: 72px; height: 72px; object-fit: contain"
+                />
+                <div>
+                  <div class="fw-semibold">Áo Real Madrid</div>
+                  <div class="text-danger fw-bold">380.000 đ</div>
+                  <small class="text-muted">Số lượng: 1</small>
+                </div>
+              </div>
+              <div class="modal-footer bg-dark">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-bs-dismiss="modal"
+                >
+                  Tiếp tục mua
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-warning btn-sm"
+                  data-bs-dismiss="modal"
+                  data-bs-toggle="modal"
+                  data-bs-target="#cartModal"
+                >
+                  Xem giỏ hàng
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal xác nhận thêm Áo Al Nassr -->
+        <div
+          class="modal fade"
+          id="alNassrModal"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-start">
+              <div class="modal-header bg-dark">
+                <h5 class="modal-title fw-bold text-light">
+                  Đã thêm vào giỏ hàng
+                </h5>
+                <button
+                  type="button"
+                  class="btn-close btn-close-white"
+                  data-bs-dismiss="modal"
+                  aria-label="Đóng"
+                ></button>
+              </div>
+              <div class="modal-body d-flex align-items-center gap-3">
+                <img
+                  src="./image/AL NASSR.png"
+                  alt="Áo Al Nassr"
+                  style="width: 72px; height: 72px; object-fit: contain"
+                />
+                <div>
+                  <div class="fw-semibold">Áo Al Nassr</div>
+                  <div class="text-danger fw-bold">320.000 đ</div>
+                  <small class="text-muted">Số lượng: 1</small>
+                </div>
+              </div>
+              <div class="modal-footer bg-dark">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-bs-dismiss="modal"
+                >
+                  Tiếp tục mua
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-warning btn-sm"
+                  data-bs-dismiss="modal"
+                  data-bs-toggle="modal"
+                  data-bs-target="#cartModal"
+                >
+                  Xem giỏ hàng
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Video -->
+    <div class="container my-4">
+      <div class="ratio ratio-16x9 shadow-sm rounded overflow-hidden bg-dark">
+        <video
+          controls
+          preload="metadata"
+          class="w-100 h-100"
+          style="object-fit: contain"
+        >
+          <source src="./video_1.mp4" type="video/mp4" />
+          Trình duyệt của bạn không hỗ trợ phát video HTML5.
+        </video>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h5 class="text-warning fw-bold mb-3">Về CR7 Shop</h5>
+            <p class="mb-1">
+              <i class="bi bi-geo-alt-fill me-2 text-warning"></i>29_Lý Hữu Tín
+            </p>
+            <p class="text-secondary small">
+              Chuyên cung cấp các mẫu quần áo thể thao chất lượng cao, thời
+              trang và năng động.
+            </p>
+          </div>
+
+          <div class="col-md-4">
+            <h5 class="text-warning fw-bold mb-3">Liên Kết Nhanh</h5>
+            <p class="mb-2">
+              <i class="bi bi-mortarboard-fill me-2 text-warning"></i>Lớp:
+              WEB13B1
+            </p>
+            <ul class="list-unstyled small">
+              <li>
+                <a href="#" class="text-secondary text-decoration-none"
+                  >Chính sách đổi trả</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-secondary text-decoration-none"
+                  >Hướng dẫn chọn size</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h5 class="text-warning fw-bold mb-3">Đăng ký nhận tin</h5>
+            <p class="text-secondary small mb-2">
+              Nhận thông tin khuyến mãi mới nhất từ shop.
+            </p>
+            <div class="input-group mb-3">
+              <input
+                type="email"
+                class="form-control form-control-sm"
+                placeholder="Email của bạn..."
+              />
+              <button class="btn btn-warning btn-sm fw-bold" type="button">
+                Đăng ký
+              </button>
+            </div>
+            <div class="d-flex gap-3 fs-5 mt-2">
+              <a href="#" class="text-white" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" class="text-white" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" class="text-white" aria-label="TikTok"
+                ><i class="bi bi-tiktok"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAP -->
+        <div class="row mt-4">
+          <div class="col-12">
+            <h5 class="text-warning fw-bold mb-3">Địa chỉ Shop</h5>
+            <div class="ratio ratio-21x9">
+              <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=106.6900%2C10.7700%2C106.7100%2C10.7850&layer=mapnik"
+                style="border: 0"
+                loading="lazy"
+                title="Bản đồ Shop CR7"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-secondary my-4" />
+
+        <div
+          class="d-flex flex-column flex-sm-row justify-content-between align-items-center text-secondary small"
+        >
+          <p class="md-2">© 2026 CR7 Shop. All rights reserved.</p>
+          <p>
+            <i class="bi bi-envelope-fill text-warning"></i>Email:
+            lyhuutin2010@gmail.com
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
